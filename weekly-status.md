@@ -1,6 +1,6 @@
 ## Weekly Status Update
 
-**Period:** 2026-11-22 ~ 2026-11-29
+**Period:** 2026-11-29 ~ 2026-12-06
 
 **Commits:** 0
 
